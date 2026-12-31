@@ -7,6 +7,18 @@ A Machine Learning project that recognizes handwritten digits (0–9) using the 
 Try the application here:
 
 https://handwritten-digit-recognition-tkj39gvmoq9jo3f9mtxmzb.streamlit.app/
+
+## Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Image Upload and Preprocessing
+![Image Processing](screenshots/prediction.png)
+
+### Prediction Results
+![Prediction Results](screenshots/results.png)
+
 ## Project Overview
 
 - **Dataset:** MNIST
