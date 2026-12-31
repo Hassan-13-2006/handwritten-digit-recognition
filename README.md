@@ -2,6 +2,11 @@
 
 A Machine Learning project that recognizes handwritten digits (0–9) using the MNIST dataset. The project compares Logistic Regression and Random Forest models and provides an interactive Streamlit web application where users can upload handwritten digit images and get predictions.
 
+## Live Demo
+
+Try the application here:
+
+https://handwritten-digit-recognition-tkj39gvmoq9jo3f9mtxmzb.streamlit.app/
 ## Project Overview
 
 - **Dataset:** MNIST
